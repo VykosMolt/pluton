@@ -1,8 +1,8 @@
 # Pluton
 
-Learn French for real, with Pluton the black cat (Poe's cat, as Baudelaire's translation names him).
+Learn French with Pluton, a black cat named after the one in Baudelaire's translation of Poe.
 
-**Use it:** https://vykosmolt.github.io/pluton/ — installs as an app on iOS (Safari → Share → Add to Home Screen),
+**Use it:** https://vykosmolt.github.io/pluton/. It installs as an app on iOS (Safari → Share → Add to Home Screen),
 Android (Chrome → Install app) and Linux (Chromium → Install). Progress stays on your device.
 
 Aimed at C1: see the Road to C1 in [PLAN.md](PLAN.md) for what's covered and what isn't yet.
@@ -10,29 +10,29 @@ Aimed at C1: see the Road to C1 in [PLAN.md](PLAN.md) for what's covered and wha
 - **Le Chemin (the path)**: ten stages from A1 to C1, framed as Pluton's journey from Poe's wall to the Paris Opéra.
   Each stage has goals across skills: words learned, verb tables, its chapter of Pluton's story (written for that
   stage's French) plus a classic from B2 on, and listening time; talking/speaking and writing are bonus ★. Home shows
-  the current stage and today's next step. **The path guides; it never locks**: every text, chapter, verb table and
-  feature is open from day one.
+  the current stage and today's next step. Nothing is locked: every text, chapter, verb table and
+  feature is open from the start.
 
 - **Runs**: ~10-minute sessions over 7,334 sentence-backed cards and a 20,000-word lookup dictionary (spoken + written
   frequency). New words are introduced in
   a real sentence, then you *type* them back: fill the gap, listen and type, recall from English (nouns with the
   right gender), and full-sentence dictées once a word is solid. Conjugation tables for 59 verbs unlock tense by
-  tense. FSRS schedules every review. Combos, points, levels, a streak, and a cat with opinions.
+  tense. FSRS schedules every review. There are combos, points, levels and a streak.
 - **Library**: Pluton's story (12 chapters, A1 to C1), your own texts (lyrics, articles, subtitles), and a shelf of
   public-domain classics (La Fontaine, Perrault, Daudet, Maupassant, Verne). Every word is coloured by whether you know
   it; the story and classics read themselves aloud with the sentence highlighted. A text gets comfortable at 98% of
   words known, and one tap queues exactly the words that get you there. Each chapter ends with a short comprehension
-  quiz — a pass is what counts it as read — and imported/classic texts can be checked by telling Pluton what they were
-  about. ✨ Story asks the AI for a new graded story at your level, built from the words you know.
+  quiz, and you have to pass it for the chapter to count as read. For imported and classic texts you can tell Pluton
+  what they were about instead. ✨ Story asks the AI for a new graded story at your level, built from the words you know.
 - **Norman Bridge**: nearly a third of English came from French. Read Poe and Lovecraft in English with those words
-  highlighted, then woven back into French as you learn them. Tap a word for its French twin and the sound change
-  that hides it (forêt → forest: the circumflex is a lost s). Classic false friends are flagged.
+  highlighted, then woven back into French as you learn them. Tap a word to see the French one and the sound change
+  between them (forêt → forest: the circumflex is a lost s). Classic false friends are flagged.
 - **Listen**: play your own French video or podcast with its subtitles; tap words in the current line, replay
   lines, pause after each line. Hours listened count toward the Road to C1.
 - **Talk** (optional, your own AI key): converse with Pluton, who answers at your level and corrects you as you go
   (typing or speaking), and get your writing marked with every error explained.
-- **Speak**: read a sentence aloud, record it, play it back beside Pluton's voice, and — where your browser has speech
-  recognition — see which words it heard. No AI key needed.
+- **Speak**: read a sentence aloud, record it, play it back next to Pluton's voice, and see which words it
+  heard if your browser has speech recognition. No AI key needed.
 - **Words / Verbs**: the whole deck as a collection with memory strength and next review, and every conjugation
   table of 59 verbs, with audio and a Practice button whatever your stage.
 - First launch offers a placement check, so people who know some French skip what they know.
