@@ -9,8 +9,14 @@ on:
   push:
     paths:
       - "native/**"
+      - "!native/**/*.md"
       - "public/data/fr/**"
       - ".github/workflows/ios.yml"
+
+# A newer push replaces the run before it.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
